@@ -1,12 +1,12 @@
 # gemini.md — Project Constitution
-> **Status:** 🟡 PENDING — Awaiting Discovery Answers
+> **Status:** 🟡 PARTIAL — Awaiting website prompt content
 > **Last Updated:** 2026-03-18
 > **Protocol:** B.L.A.S.T. v1.0
 
 ---
 
 ## 📌 North Star (Project Goal)
-> _To be defined after Discovery Questions are answered._
+> Build a **beautiful, visually engaging static website** as a personal information-collection overview. No backend, no integrations — pure frontend excellence.
 
 ---
 
@@ -14,17 +14,17 @@
 
 ### Input Payload
 ```json
-// To be defined after Discovery phase
+// Static website — no dynamic data input at this stage
 {
-  "input": "PENDING"
+  "input": "static content / copy from user prompt"
 }
 ```
 
 ### Output / Delivery Payload
 ```json
-// To be defined after Discovery phase
+// A visually stunning static website
 {
-  "output": "PENDING"
+  "output": "index.html + CSS + assets, deployed locally and committed to GitHub"
 }
 ```
 
@@ -33,14 +33,15 @@
 ## 🔗 Integrations
 | Service | Purpose | Status |
 |---------|---------|--------|
-| _PENDING_ | _PENDING_ | ⬜ Not started |
+| None | Static site — no external integrations at this stage | ✅ N/A |
 
 ---
 
 ## 🧠 Behavioral Rules
-> _To be defined after Discovery Questions are answered._
-
-1. PENDING
+1. Static HTML/CSS only — no backend, no database, no API calls.
+2. Visual quality is the primary success metric.
+3. All assets go in the project root or `assets/` subdirectory.
+4. Site must be self-contained and openable via `index.html`.
 
 ---
 
